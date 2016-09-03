@@ -1,5 +1,5 @@
 # Description
-This project is a port to mobile technologies (IOS and Android) of the tutorial of ThinMatrix how create one 3D engine of published in his youtube channel (https://www.youtube.com/channel/UCUkRj4qoT1bsWpE_C8lZYoQ).
+This project is a port to mobile technologies (IOS and Android) of the tutorial write by ThinMatrix "how create one 3D engine" and published in his youtube channel (https://www.youtube.com/channel/UCUkRj4qoT1bsWpE_C8lZYoQ).
 
 # Current state
 
