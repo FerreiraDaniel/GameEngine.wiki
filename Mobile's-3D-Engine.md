@@ -11,7 +11,7 @@ For instance for Module (Java/OpenGL 3.2) is possible to set a simulation of fog
 While for Android there is not fog at all
 ![Android's screenshot](https://github.com/FerreiraDaniel/GameEngine/blob/master/ScreenShots/android.png)
 
-And for IOS there is not even terrain (yet)
+And for IOS there is not even a multi-texture terrain (yet)
 
 ![IOS's screenshot](https://github.com/FerreiraDaniel/GameEngine/blob/master/ScreenShots/ios.png)
 
