@@ -33,7 +33,7 @@ For android is used
 For IOS is used
 
 * XCode - EDI 
-* Objective C - Development language
+* Swift - Development language
 * OpenGL ES 3.2 - To render Graphics
 
 ![IOS's screenshot](https://github.com/FerreiraDaniel/GameEngine/blob/master/ScreenShots/ios.png)
